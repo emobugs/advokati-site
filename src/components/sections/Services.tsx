@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 interface ServiceCardData {
 	title: string;
@@ -103,7 +103,7 @@ export default function Services() {
 	return (
 		<section id="services" className="bg-[#f5f0eb] min-h-screen">
 			{/* Section header — sticky while cards scroll past */}
-			<div className="sticky top-0 z-1000 bg-[#f5f0eb] md:py-24 py-8 text-center border-b border-[#e0d8d0]">
+			<div className="sticky top-0 z-1000 bg-[#f5f0eb] md:py-16 py-8 text-center border-b border-[#e0d8d0]">
 				<div className="text-[#812c30] text-xs tracking-[0.4em] uppercase font-semibold mb-3">
 					ТОВА В КОЕТО СМЕ ДОБРИ
 				</div>
@@ -198,7 +198,7 @@ export default function Services() {
 					href="#contacts"
 					onClick={(e) => {
 						e.preventDefault();
-						document.querySelector('#contacts')?.scrollIntoView({ behavior: 'smooth' });
+						document.querySelector("#contacts")?.scrollIntoView({ behavior: "smooth" });
 					}}
 					className="inline-flex items-center gap-3 px-10 py-3.5 border-2 border-[#812c30] text-[#812c30] font-bold tracking-widest uppercase text-xs hover:bg-[#812c30] hover:text-white transition-colors duration-300"
 				>
@@ -241,8 +241,12 @@ export default function Services() {
 								key={i}
 								initial={{ y: 50, opacity: 0 }}
 								whileInView={{ y: 0, opacity: 1 }}
-								viewport={{ once: true, margin: '-60px' }}
-								transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: i * 0.12 }}
+								viewport={{ once: true, margin: "-60px" }}
+								transition={{
+									duration: 0.65,
+									ease: [0.22, 1, 0.36, 1],
+									delay: i * 0.12,
+								}}
 								className="group relative overflow-hidden rounded-xl shadow-md cursor-pointer"
 							>
 								<div
